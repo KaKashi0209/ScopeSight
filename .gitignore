@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.state/
+.context/
+.env*
+!.env.example
+*.log
+monitored/*
+!monitored/example-config.json

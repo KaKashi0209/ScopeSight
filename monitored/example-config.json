@@ -1,0 +1,12 @@
+{
+  "description": "Inert teaching fixture. These illustrative settings are never loaded by the console.",
+  "exampleClient": {
+    "rejectUnauthorized": false
+  },
+  "exampleSession": {
+    "cookie": {
+      "secure": true,
+      "httpOnly": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "scope": "Saved NSE public filing only. Observations apply only to the bytes with the stated SHA-256. No website-document, malware, redaction or digital-signature assessment.",
+  "filing_context": "Local recon note R1 dates the NSE clarification to 2026-11-02. This is a filing reference, not a date verified from the saved bytes.",
+  "status": "complete",
+  "sha256": "50ee042c0717d3cdd4bdb4ad8307873f8f3b4383c94d09923751f73f1be46169",
+  "pdf_magic": true,
+  "parser_opened": true,
+  "encrypted": false,
+  "page_count": 1,
+  "catalog_open_action": false,
+  "catalog_aa": false,
+  "document_javascript_entries": false,
+  "embedded_files_entries": false,
+  "acroform": true,
+  "info_fields_exist": true
+}

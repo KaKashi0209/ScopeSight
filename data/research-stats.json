@@ -1,0 +1,346 @@
+{
+ "generated_note": "Aggregate research statistics. No hostnames, IPs or URLs. Derived from passive collection.",
+ "collected": "2026-12-15",
+ "headline": {
+  "ct_names": 902,
+  "assets": 918,
+  "live": 301,
+  "vendors": 18,
+  "findings": 12,
+  "outbound_requests": 1238,
+  "requests_to_bank_hosts": 0
+ },
+ "sources": [
+  {
+   "label": "CT hostnames (crt.sh)",
+   "value": 902
+  },
+  {
+   "label": "DNS resolved (DoH)",
+   "value": 314
+  },
+  {
+   "label": "Shodan InternetDB IPs",
+   "value": 73
+  },
+  {
+   "label": "RIPEstat IPs",
+   "value": 73
+  },
+  {
+   "label": "RDAP lookups",
+   "value": 5
+  },
+  {
+   "label": "Wayback URL hits",
+   "value": 14995
+  }
+ ],
+ "certs_per_year": [
+  {
+   "label": "2017",
+   "value": 4
+  },
+  {
+   "label": "2018",
+   "value": 32
+  },
+  {
+   "label": "2019",
+   "value": 26
+  },
+  {
+   "label": "2020",
+   "value": 77
+  },
+  {
+   "label": "2021",
+   "value": 79
+  },
+  {
+   "label": "2022",
+   "value": 136
+  },
+  {
+   "label": "2023",
+   "value": 123
+  },
+  {
+   "label": "2024",
+   "value": 134
+  },
+  {
+   "label": "2025",
+   "value": 198
+  },
+  {
+   "label": "2026",
+   "value": 72
+  }
+ ],
+ "issuers": [
+  {
+   "label": "GoDaddy",
+   "value": 699
+  },
+  {
+   "label": "DigiCert",
+   "value": 325
+  },
+  {
+   "label": "Google Trust Services",
+   "value": 213
+  },
+  {
+   "label": "Cloudflare",
+   "value": 68
+  },
+  {
+   "label": "Let's Encrypt",
+   "value": 44
+  },
+  {
+   "label": "Amazon",
+   "value": 36
+  },
+  {
+   "label": "Sectigo",
+   "value": 4
+  }
+ ],
+ "by_environment": [
+  {
+   "label": "prod",
+   "value": 842
+  },
+  {
+   "label": "uat",
+   "value": 30
+  },
+  {
+   "label": "cug",
+   "value": 20
+  },
+  {
+   "label": "dr",
+   "value": 10
+  },
+  {
+   "label": "sandbox",
+   "value": 10
+  },
+  {
+   "label": "beta",
+   "value": 3
+  },
+  {
+   "label": "dev",
+   "value": 3
+  }
+ ],
+ "by_exposure": [
+  {
+   "label": "nxdomain",
+   "value": 489
+  },
+  {
+   "label": "live",
+   "value": 301
+  },
+  {
+   "label": "no-A",
+   "value": 100
+  },
+  {
+   "label": "cname-only",
+   "value": 28
+  }
+ ],
+ "by_hosting": [
+  {
+   "label": "Cloudflare",
+   "value": 232
+  },
+  {
+   "label": "AWS",
+   "value": 26
+  },
+  {
+   "label": "-",
+   "value": 14
+  },
+  {
+   "label": "NTT (DC/DR)",
+   "value": 12
+  },
+  {
+   "label": "F5 Distributed Cloud",
+   "value": 5
+  },
+  {
+   "label": "Tata",
+   "value": 2
+  },
+  {
+   "label": "GCP",
+   "value": 2
+  },
+  {
+   "label": "CtrlS",
+   "value": 2
+  }
+ ],
+ "findings_by_severity": [
+  {
+   "label": "critical",
+   "value": 3
+  },
+  {
+   "label": "high",
+   "value": 3
+  },
+  {
+   "label": "medium",
+   "value": 5
+  },
+  {
+   "label": "low",
+   "value": 1
+  }
+ ],
+ "risk_histogram": [
+  {
+   "label": "0-20",
+   "value": 1
+  },
+  {
+   "label": "20-40",
+   "value": 4
+  },
+  {
+   "label": "40-60",
+   "value": 4
+  },
+  {
+   "label": "60-80",
+   "value": 3
+  },
+  {
+   "label": "80-100",
+   "value": 0
+  }
+ ],
+ "vendors_by_weight": [
+  {
+   "label": "critical",
+   "value": 1
+  },
+  {
+   "label": "high",
+   "value": 4
+  },
+  {
+   "label": "positive",
+   "value": 3
+  },
+  {
+   "label": "medium",
+   "value": 7
+  },
+  {
+   "label": "low",
+   "value": 3
+  }
+ ],
+ "vendors_by_category": [
+  {
+   "label": "Email",
+   "value": 3
+  },
+  {
+   "label": "Onboarding",
+   "value": 1
+  },
+  {
+   "label": "CMS",
+   "value": 1
+  },
+  {
+   "label": "Credit",
+   "value": 1
+  },
+  {
+   "label": "API",
+   "value": 1
+  },
+  {
+   "label": "DNS",
+   "value": 1
+  },
+  {
+   "label": "WAF",
+   "value": 1
+  },
+  {
+   "label": "BBPS",
+   "value": 1
+  }
+ ],
+ "dangling_funnel": [
+  {
+   "label": "Naive matches",
+   "value": 107
+  },
+  {
+   "label": "After context filter",
+   "value": 34
+  },
+  {
+   "label": "Needs authorised check",
+   "value": 6
+  },
+  {
+   "label": "Asserted exploitable",
+   "value": 0
+  }
+ ],
+ "email_posture": [
+  {
+   "label": "pass",
+   "value": 3
+  },
+  {
+   "label": "fail",
+   "value": 2
+  },
+  {
+   "label": "warn",
+   "value": 4
+  }
+ ],
+ "ml_benchmark": {
+  "accuracy": 0.993,
+  "macro_f1": 0.953,
+  "brier": 0.0112,
+  "calibration": [
+   {
+    "label": "0.4-0.6",
+    "predicted": 0.547,
+    "actual": 1.0,
+    "n": 3
+   },
+   {
+    "label": "0.6-0.8",
+    "predicted": 0.742,
+    "actual": 1.0,
+    "n": 1
+   },
+   {
+    "label": "0.8-1.0",
+    "predicted": 0.984,
+    "actual": 0.993,
+    "n": 135
+   }
+  ]
+ }
+}
